@@ -15,6 +15,12 @@
   "editor.parameterHints.enabled": false,
   "editor.wordBasedSuggestions": "off",
   "editor.tabCompletion": "off",
-"files.exclude": {},
+"files.exclude": {
+    "answers": true,
+    "**/check.js": true,
+    "shared": true,
+    ".gitignore": true,
+    ".vscode": true
+  },
 "liveServer.settings.port": 5501
 }

@@ -1,11 +1,11 @@
 # Breeze 🌬️
 
 Welcome! In this course you'll learn to code with **JavaScript** — the language
-that makes web pages *do things* — and then make your pages look great with
+that makes web pages _do things_ — and then make your pages look great with
 **CSS**.
 
-- **JavaScript** — the actions and logic (the *behavior*)
-- **CSS** — the colors, fonts, and style (the *looks*)
+- **JavaScript** — the actions and logic (the _behavior_)
+- **CSS** — the colors, fonts, and style (the _looks_)
 
 You'll start by writing real JavaScript, then learn to style your pages. By the
 end you'll have written code you can show your friends and family.
@@ -31,24 +31,23 @@ Every time you save a file, the page updates automatically. 🎉
 3. Look at your page with **Go Live**.
 4. Check the **✅ / ❌ panel** at the bottom of the page — it tells you what's
    working and what still needs fixing.
-5. Stuck? Peek at the finished version in the **`answers/`** folder.
 
 ## Chapters
 
-| # | Chapter | What You'll Learn |
-|---|---------|-------------------|
-| 0 | Super Basic JavaScript | Strings, variables, and numbers |
-| 1 | Functions in JavaScript | Make your own reusable commands |
-| 2 | Variables Inside Functions | Work out answers step by step |
-| 3 | If / Else | Teach the computer to make choices |
-| 4 | CSS Basics | Colors, fonts, spacing, and centering |
-| 5 | For Loop | Repeat things without retyping them |
-| 6 | Lists | Store and loop over many things at once |
-| 7 | More Complex CSS | Layout, shadows, and hover effects |
+| #   | Chapter                    | What You'll Learn                       |
+| --- | -------------------------- | --------------------------------------- |
+| 0   | Super Basic JavaScript     | Strings, variables, and numbers         |
+| 1   | Functions in JavaScript    | Make your own reusable commands         |
+| 2   | Variables Inside Functions | Work out answers step by step           |
+| 3   | If / Else                  | Teach the computer to make choices      |
+| 4   | CSS Basics                 | Colors, fonts, spacing, and centering   |
+| 5   | For Loop                   | Repeat things without retyping them     |
+| 6   | Lists                      | Store and loop over many things at once |
+| 7   | More Complex CSS           | Layout, shadows, and hover effects      |
 
 ## A Note on AI Helpers
 
 This course turns off autocomplete and AI suggestions on purpose. In the
-beginning, coding is like learning an instrument — you get better by *typing it
-yourself*, mistakes and all. That's how it sticks. The AI will still be there
+beginning, coding is like learning an instrument — you get better by _typing it
+yourself_, mistakes and all. That's how it sticks. The AI will still be there
 when you're older and ready for it. 💪
