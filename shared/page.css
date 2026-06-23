@@ -1,0 +1,37 @@
+/*
+  page.css  —  basic page look for the JavaScript chapters.
+  You do NOT need to edit this file. (You'll write your own CSS in the
+  CSS chapters later!)
+*/
+
+body {
+  font-family: -apple-system, "Segoe UI", Arial, sans-serif;
+  background: #f4f7fb;
+  color: #1a1a1a;
+  margin: 0;
+  padding: 32px;
+  line-height: 1.5;
+}
+
+h1 {
+  color: #2b6cb0;
+}
+
+#output {
+  margin-top: 16px;
+  padding: 16px;
+  background: #ffffff;
+  border: 2px solid #d8e2ef;
+  border-radius: 12px;
+  min-height: 40px;
+  font-size: 18px;
+}
+
+.print-line {
+  padding: 4px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.print-line:last-child {
+  border-bottom: none;
+}

@@ -1,0 +1,48 @@
+/* Chapter 4 — CSS Basics
+
+   CSS is how you style a web page. You pick something on the page (a
+   "selector"), then set how it looks inside { curly braces }.
+
+   EXAMPLE — this would make every <h2> heading green and centered:
+
+       h2 {
+         color: green;
+         text-align: center;
+       }
+
+   Now you try! Write a rule for each TODO below.
+   Save, then click "Go Live" to check.
+
+   Handy selectors for this page:
+     body        the whole page
+     #title      the big heading
+     #intro      the welcome paragraph
+     #card       the box that says "I am a box."
+*/
+
+
+/* TODO 1: Give the whole page a background color.
+   (body { background-color: ... } — pick any color you like.) */
+
+
+/* TODO 2: Make the #title heading a color of your choice (not black). */
+
+
+/* TODO 3: Center the #title text.  (text-align: center;) */
+
+
+/* TODO 4: Make the #intro paragraph's text bigger: font-size: 20px; */
+
+
+/* TODO 5: Give the #card box a background color of your choice. */
+
+
+/* TODO 6: Add 20px of padding inside the #card (space around the text). */
+
+
+/* TODO 7: Give the #card a width of 200px, then center it across the page
+   using left-and-right margins set to auto.
+   (width: 200px;  and  margin: 0 auto;) */
+
+
+/* TODO 8: Give the #card rounded corners with border-radius (any size). */

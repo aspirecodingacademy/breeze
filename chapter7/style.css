@@ -1,0 +1,49 @@
+/* Chapter 7 — More Complex CSS
+
+   Now we'll arrange things on the page and add some flair.
+
+   EXAMPLE — "flexbox" lets you line boxes up in a row and space them out:
+
+       .row {
+         display: flex;
+         gap: 10px;
+       }
+
+   Now you try! Write a rule for each TODO below.
+   Save, then click "Go Live" to check.
+
+   Handy selectors for this page:
+     #gallery        the container holding the three cards
+     .card           each of the three cards
+     .fancy          the "Hover me" button
+*/
+
+
+/* TODO 1: Make #gallery a flex container so the cards sit in a row.
+   (display: flex;) */
+
+
+/* TODO 2: Space the cards evenly with  justify-content: space-between;
+   (or try: center) */
+
+
+/* TODO 3: Add a gap of 16px between the cards.  (gap: 16px;) */
+
+
+/* TODO 4: Give each .card a width of 100px and a height of 100px. */
+
+
+/* TODO 5: Give each .card a box-shadow so it looks like it's floating.
+   (box-shadow: 0 4px 8px gray;) */
+
+
+/* TODO 6: Center the text inside each .card using flexbox:
+   display: flex; align-items: center; justify-content: center; */
+
+
+/* TODO 7: Make the .fancy button change its background-color when you
+   hover over it.  (.fancy:hover { background-color: orange; }) */
+
+
+/* TODO 8: Add a smooth transition to the .fancy button so the color
+   change fades in.  (transition: 0.3s;) */

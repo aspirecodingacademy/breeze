@@ -1,0 +1,42 @@
+/* Chapter 4 — CSS Basics  (ANSWER) */
+
+/* TODO 1 */
+body {
+  background-color: lightblue;
+}
+
+/* TODO 2 */
+#title {
+  color: darkblue;
+}
+
+/* TODO 3 */
+#title {
+  text-align: center;
+}
+
+/* TODO 4 */
+#intro {
+  font-size: 20px;
+}
+
+/* TODO 5 */
+#card {
+  background-color: gold;
+}
+
+/* TODO 6 */
+#card {
+  padding: 20px;
+}
+
+/* TODO 7 */
+#card {
+  width: 200px;
+  margin: 0 auto;
+}
+
+/* TODO 8 */
+#card {
+  border-radius: 12px;
+}

@@ -1,0 +1,28 @@
+/* Chapter 7 — More Complex CSS  (ANSWER) */
+
+/* TODO 1, 2, 3 */
+#gallery {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* TODO 4, 5, 6 */
+.card {
+  width: 100px;
+  height: 100px;
+  box-shadow: 0 4px 8px gray;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* TODO 8 */
+.fancy {
+  transition: 0.3s;
+}
+
+/* TODO 7 */
+.fancy:hover {
+  background-color: orange;
+}
